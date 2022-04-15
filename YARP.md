@@ -1,0 +1,1 @@
+关于 YARP 的相关配置请参考 [官方文档](https://microsoft.github.io/reverse-proxy/articles/getting-started.html)
